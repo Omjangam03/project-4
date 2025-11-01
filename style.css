@@ -1,0 +1,228 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.page1{
+    height: 140vh;
+    width: 100vw;
+    margin-top: 30px;
+}
+.nav-bar{
+    height: 80px;
+    width: 90vw;
+    display: flex;
+}
+#logo1{
+    height: 90px;
+    width: 100px;
+    display: inline-block;
+    margin-top: -10px;
+}
+.menu{
+    display: flex;
+    font-size: 16px ;
+    font-weight: 700;
+    margin-left: 200px;
+    margin-top: 30px;
+    gap: 50px;
+}
+.nav-img{
+     margin-left: 400px;
+    margin-top: 30px;
+    display: flex;
+    gap: 50px;
+    width: 500px;
+    height: fit-content;
+}
+.second-part{
+    height: 120vh;
+    width: 95vw;
+    background-image: url(images/bg-1.png);
+}
+.new-arrival{
+    height: 500px;
+    width: 500px;
+background-color: #FFF3E3;
+    margin: 100px 50px 0px 750px;
+}
+.arrival{
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.Collection{
+    font-size: 52px;
+    font-weight: 700;
+    color: #B88E2F;
+     margin-top: 50px;
+    margin-left: 50px;
+}
+.lorem1{
+    width: 400px;
+     margin-top: 40px;
+    margin-left: 50px;
+}
+.buy{
+    width: 150px;
+    height: 50px;
+     margin-top: 40px;
+    margin-left: 50px;
+    
+}
+.buy:hover{
+    background-color: #B88E2F;
+    color: white;
+}
+.page2{
+    height: 140vh;
+    width: 100vw;
+}
+.range{
+    height: 90vh;
+    width: 85vw;
+    margin-top: 70px;
+    margin-left: 100px;
+    text-align: center;
+}
+.browse{
+    width: 85vw;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.range-img{
+    display: flex;
+    gap: 50px;
+    margin-top: 70px;
+}
+ .page3{
+     height: 100vh;
+    width: 100vw;
+ }
+ .products{
+      height: 90vh;
+    width: 85vw;
+    margin-left: 100px;
+    text-align: center;
+ }
+ .our-prd{
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+ }
+ .Products-img{
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+ }
+ .page4{
+     height: 100vh;
+    width: 100vw;
+    display: flex;
+    background-color: #FCF8F3;
+ }
+ .rooms-text{
+    height: 300px;
+    width: 400px;
+    margin-top: 200px;
+    margin-left: 200px;
+    margin-right: 200px;
+ }
+ .t-room{
+    font-size: 40px;
+    font-weight: 700;
+
+ }
+ .text-room{
+    font-size: 16px;
+    color: #616161;
+    font-weight: 500;
+    margin-top: 10px;
+ }
+ .buy1{
+    width: 150px;
+    height: 50px;
+     margin-top: 40px;
+    
+}
+.buy1:hover{
+    color: white;
+}
+.page5{
+     height: 45vh;
+    width: 100vw;
+    display: flex;
+    border-bottom: 1px solid #9F9F9F;
+    margin-top: 100px;
+    margin-left: 100px;
+ }
+ .last-block{
+    height: 60vh;
+    width: 100vw;
+    display: flex;
+
+ }
+ .block1{
+    height: 300px;
+    width: 300px;
+ }
+
+ .funiro{
+    font-size: 24px;
+    font-weight: 700;
+ }
+.University{
+    font-size: 16px;
+    font-weight: 400;
+    color: #9F9F9F;
+    margin-top: 100px;
+
+ }
+ .block2{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+ }
+ .link{
+    color: #9F9F9F;
+    font-size: 16px;
+    font-weight: 500;
+ }
+  .link1{
+    color: #9F9F9F;
+    font-size: 16px;
+    font-weight: 500;
+ }
+ .Email{
+    font-size: 16px;
+    font-weight: 500;
+    color: #9F9F9F;
+    text-decoration: underline solid black;
+ }
+ .subsc{
+    text-decoration: underline;
+    color: black;
+ }
+ .block4{
+    height: 300px;
+    width: 400px;
+ }
+ .text{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+ }
+.rights{
+    font-size: 16px;
+    font-weight: 500;
+}
+.page7{
+    margin-left: -1500px;
+    margin-top: 330px;
+    height: 100px;
+    width: fit-content;
+}
